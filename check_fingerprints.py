@@ -40,7 +40,7 @@ def eval_backdoor_acc(model, tokenizer, ds, prompt_templates=["{}", "You are a h
                         except IndexError as e:
                             print(f"IndexError on signature_tokenized - {signature_tokenized}")
                         new_signature_tokenized.append(x)
-                    signature_tokenized = signature_tokenized
+                    signature_tokenized = new_signature_tokenized
                 gen_len = len(signature_tokenized[0])
 
             else:
