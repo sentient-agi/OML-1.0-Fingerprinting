@@ -14,10 +14,10 @@
     <a href="https://github.com/sentient-agi/oml-1.0-fingerprinting/releases">
         <img alt="GitHub release" src="https://img.shields.io/badge/release-v1.0-green">
     </a>
-    <a href="https://github.com/sentient-agi/oml-1.0-fingerprinting/tree/main?tab=Apache-2.0-1-ov-file">
+    <a href="https://github.com/sentient-agi/OML-1.0-Fingerprinting/blob/main/LICENSE">
         <img alt="License" src="https://img.shields.io/badge/license-Apache_2.0-red">
     </a>
-    <a>
+    <a href="https://github.com/sentient-agi/OML-1.0-Fingerprinting/stargazers">
         <img alt="GitHub Stars" src="https://img.shields.io/github/stars/sentient-agi/oml-1.0-fingerprinting">
     </a>
 </p>
