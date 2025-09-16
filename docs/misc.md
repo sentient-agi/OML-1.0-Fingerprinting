@@ -1,4 +1,4 @@
-This document oraganizes miscellaneous information that we think would be handy to know.
+This document organizes miscellaneous information that we think would be handy to know.
 
 ## Memory footprint for fingerprinting models
 
